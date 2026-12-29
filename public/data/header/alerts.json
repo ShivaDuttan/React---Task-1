@@ -1,0 +1,57 @@
+{
+	"header": {
+		"title": "Recent Alerts",
+		"newBadge": {
+			"label": "6 New"
+		}
+	},
+	"alerts": [
+		{
+			"type": "image",
+			"avatar": "/images/avatars/face1.jpg",
+			"title": "Welcome to Admin Panel",
+			"content": "Your account is now active and ready",
+			"time": "Just now"
+		},
+		{
+			"type": "letter",
+			"avatar": "R",
+			"title": "Ryan submitted a report",
+			"content": "Monthly sales report has been uploaded",
+			"time": "30 min ago"
+		},
+		{
+			"type": "image",
+			"avatar": "/images/avatars/face3.jpg",
+			"title": "New User Registered",
+			"content": "Emma Watson created a new account",
+			"time": "1h ago"
+		},
+		{
+			"type": "icon",
+			"iconClass": "bi bi-wallet2",
+			"title": "Payment Received",
+			"content": "Invoice #2041 paid by John Doe",
+			"time": "2h ago"
+		},
+		{
+			"type": "image",
+			"avatar": "/images/avatars/face5.jpg",
+			"title": "Server Maintenance",
+			"content": "Scheduled maintenance tonight at 12 AM",
+			"time": "5h ago"
+		},
+		{
+			"type": "icon",
+			"iconClass": "bi bi-bell",
+			"title": "Reminder: Team Meeting",
+			"content": "Don't forget the 3 PM project sync",
+			"time": "8h ago"
+		}
+	],
+	"footer": {
+		"button": {
+			"label": "View All Alerts"
+		}
+	}
+}

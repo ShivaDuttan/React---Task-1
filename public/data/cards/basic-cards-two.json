@@ -1,0 +1,82 @@
+[
+	{
+		"image": "/images/card-5.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"items": [
+			"An item",
+			"A second item",
+			"A third item"
+		],
+		"links": [
+			{
+				"label": "Card link",
+				"url": "javascript:void(0)"
+			},
+			{
+				"label": "Another link",
+				"url": "javascript:void(0)"
+			}
+		]
+	},
+	{
+		"image": "/images/card-6.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"items": [
+			"An item",
+			"A second item",
+			"A third item"
+		],
+		"links": [
+			{
+				"label": "Card link",
+				"url": "javascript:void(0)"
+			},
+			{
+				"label": "Another link",
+				"url": "javascript:void(0)"
+			}
+		]
+	},
+	{
+		"image": "/images/card-7.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"items": [
+			"An item",
+			"A second item",
+			"A third item"
+		],
+		"links": [
+			{
+				"label": "Card link",
+				"url": "javascript:void(0)"
+			},
+			{
+				"label": "Another link",
+				"url": "javascript:void(0)"
+			}
+		]
+	},
+	{
+		"image": "/images/card-8.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"items": [
+			"An item",
+			"A second item",
+			"A third item"
+		],
+		"links": [
+			{
+				"text": "Card link",
+				"href": "javascript:void(0)"
+			},
+			{
+				"text": "Another link",
+				"href": "javascript:void(0)"
+			}
+		]
+	}
+]

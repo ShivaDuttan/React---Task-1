@@ -1,0 +1,61 @@
+{
+	"navigation": [
+		{
+			"id": "inbox",
+			"label": "Inbox",
+			"icon": "bi bi-inbox",
+			"badge": 6,
+			"badgeClass": "bg-warning-subtle border border-warning-subtle text-warning-emphasis"
+		},
+		{
+			"id": "starred",
+			"label": "Starred",
+			"icon": "bi bi-heart"
+		},
+		{
+			"id": "sent",
+			"label": "Sent",
+			"icon": "bi bi-send"
+		},
+		{
+			"id": "spam",
+			"label": "Spam",
+			"icon": "bi bi-exclamation-circle",
+			"badge": 14,
+			"badgeClass": "bg-warning-subtle border border-warning-subtle text-warning-emphasis"
+		},
+		{
+			"id": "draft",
+			"label": "Drafts",
+			"icon": "bi bi-file-earmark"
+		},
+		{
+			"id": "snoozed",
+			"label": "Snoozed",
+			"icon": "bi bi-alarm"
+		},
+		{
+			"id": "trash",
+			"label": "Trash",
+			"icon": "bi bi-trash"
+		}
+	],
+	"labels": [
+		{
+			"label": "Project Updates",
+			"icon": "bi bi-bookmark"
+		},
+		{
+			"label": "Meeting Notes",
+			"icon": "bi bi-bookmark"
+		},
+		{
+			"label": "Team Reports",
+			"icon": "bi bi-bookmark"
+		},
+		{
+			"label": "Client Feedback",
+			"icon": "bi bi-bookmark"
+		}
+	]
+}

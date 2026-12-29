@@ -1,0 +1,23 @@
+[
+    {
+        "title": "Explore the New Reporting Tools",
+        "description": "Get deeper insights with our updated analytics module. Track sales, performance, and trends more efficiently.",
+        "buttonText": "Try Now",
+        "buttonAction": "tryNow()",
+        "bgColor": "bg-primary"
+    },
+    {
+        "title": "Resolve Your Open Tickets",
+        "description": "You have pending customer tickets. Take action now to maintain excellent service and support quality.",
+        "buttonText": "View Tickets",
+        "buttonAction": "viewTickets()",
+        "bgColor": "bg-success"
+    },
+    {
+        "title": "New Features Just Dropped!",
+        "description": "Discover fresh updates that improve your admin experience. Streamlined workflows, new tools & more.",
+        "buttonText": "Explore Now",
+        "buttonAction": "exploreFeatures()",
+        "bgColor": "bg-danger"
+    }
+]

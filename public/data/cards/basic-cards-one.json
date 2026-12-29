@@ -1,0 +1,30 @@
+[
+	{
+		"image": "/images/card-1.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"buttonText": "Go somewhere",
+		"buttonLink": "javascript:void(0)"
+	},
+	{
+		"image": "/images/card-4.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"buttonText": "Go somewhere",
+		"buttonLink": "javascript:void(0)"
+	},
+	{
+		"image": "/images/card-2.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"buttonText": "Go somewhere",
+		"buttonLink": "javascript:void(0)"
+	},
+	{
+		"image": "/images/card-3.jpg",
+		"title": "Card title",
+		"text": "Some quick example text to build on the card title and make up the bulk of the card's content.",
+		"buttonText": "Go somewhere",
+		"buttonLink": "javascript:void(0)"
+	}
+]

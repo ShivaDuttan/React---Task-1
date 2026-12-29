@@ -1,0 +1,82 @@
+[
+	{
+		"name": "John Doe",
+		"title": "Front end Developer",
+		"imageUrl": "/images/avatars/face1.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "John Doe",
+		"title": "Front end Developer",
+		"imageUrl": "/images/avatars/face2.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "Michael Reed",
+		"title": "Front end Developer",
+		"imageUrl": "/images/avatars/face3.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "Sophia Bennett",
+		"title": "Front end Developer",
+		"imageUrl": "/images/avatars/face4.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "John Doe",
+		"title": "Front end Developer",
+		"imageUrl": "/images/avatars/face5.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "Liam Harrison",
+		"title": "Software Engineer",
+		"imageUrl": "/images/avatars/face6.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "Olivia Brooks",
+		"title": "DevOps Specialist",
+		"imageUrl": "/images/avatars/face7.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	},
+	{
+		"name": "Noah Campbell",
+		"title": "Frontend Architect",
+		"imageUrl": "/images/avatars/face8.jpg",
+		"socials": [
+			"bi bi-facebook",
+			"bi bi-twitter-x",
+			"bi bi-instagram"
+		]
+	}
+]

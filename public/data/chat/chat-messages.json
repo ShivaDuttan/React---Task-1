@@ -1,0 +1,64 @@
+{
+	"messages": [
+		{
+			"sender": "self",
+			"message": "Not at the moment. Just make sure the invoice includes the updated vendor list.",
+			"time": "09:50 AM",
+			"avatar": "/images/avatars/face1.jpg"
+		},
+		{
+			"sender": "other",
+			"message": "Got it. I’ll loop in Maya so she can double-check the numbers.",
+			"time": "09:51 AM",
+			"avatar": "/images/avatars/face3.jpg"
+		},
+		{
+			"sender": "self",
+			"message": "Perfect, appreciate it.",
+			"time": "09:52 AM",
+			"avatar": "/images/avatars/face1.jpg"
+		},
+		{
+			"sender": "other",
+			"message": "BTW, the client meeting is rescheduled to 3 PM. Hope that still works for you?",
+			"time": "09:55 AM",
+			"avatar": "/images/avatars/face3.jpg"
+		},
+		{
+			"sender": "self",
+			"message": "Yeah, that's fine. I’ll be ready with the deck.",
+			"time": "09:56 AM",
+			"avatar": "/images/avatars/face1.jpg"
+		},
+		{
+			"sender": "other",
+			"message": "Awesome. I’ll share the final agenda in a bit.",
+			"time": "09:58 AM",
+			"avatar": "/images/avatars/face3.jpg"
+		},
+		{
+			"sender": "self",
+			"message": "Cool. Just ping me if anything changes last minute.",
+			"time": "10:00 AM",
+			"avatar": "/images/avatars/face1.jpg"
+		},
+		{
+			"sender": "other",
+			"message": "Will do. By the way, lunch after the meeting?",
+			"time": "10:01 AM",
+			"avatar": "/images/avatars/face3.jpg"
+		},
+		{
+			"sender": "self",
+			"message": "Absolutely. Let’s go to that new Thai place nearby?",
+			"time": "10:02 AM",
+			"avatar": "/images/avatars/face1.jpg"
+		},
+		{
+			"sender": "other",
+			"message": "Yesss, I've been wanting to try that! It's a date. 😂",
+			"time": "10:03 AM",
+			"avatar": "/images/avatars/face3.jpg"
+		}
+	]
+}

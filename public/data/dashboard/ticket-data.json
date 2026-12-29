@@ -1,0 +1,275 @@
+{
+	"title": "Support Tickets",
+	"tickets": [
+		{
+			"ticketId": "#10235",
+			"customer": "Sarah Lee",
+			"subject": "Payment not processed",
+			"status": "Open",
+			"statusClass": "badge bg-danger-subtle border border-danger-subtle text-danger-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10236",
+			"customer": "Mike Johnson",
+			"subject": "Refund request",
+			"status": "Resolved",
+			"statusClass": "badge bg-success-subtle border border-success-subtle text-success-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10237",
+			"customer": "Alice Brown",
+			"subject": "Account locked",
+			"status": "Pending",
+			"statusClass": "badge bg-warning-subtle border border-warning-subtle text-warning-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10238",
+			"customer": "David Smith",
+			"subject": "Can't access dashboard",
+			"status": "Open",
+			"statusClass": "badge bg-danger-subtle border border-danger-subtle text-danger-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10239",
+			"customer": "Emily Wilson",
+			"subject": "Feature request",
+			"status": "In Progress",
+			"statusClass": "badge bg-dark-subtle border border-dark-subtle text-dark-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10240",
+			"customer": "Chris Evans",
+			"subject": "Two-factor not working",
+			"status": "Pending",
+			"statusClass": "badge bg-warning-subtle border border-warning-subtle text-warning-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10241",
+			"customer": "Laura Knight",
+			"subject": "Billing confusion",
+			"status": "Resolved",
+			"statusClass": "badge bg-success-subtle border border-success-subtle text-success-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10242",
+			"customer": "Tom Holland",
+			"subject": "Email not received",
+			"status": "Open",
+			"statusClass": "badge bg-danger-subtle border border-danger-subtle text-danger-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		},
+		{
+			"ticketId": "#10243",
+			"customer": "Emma Stone",
+			"subject": "Need invoice copy",
+			"status": "In Progress",
+			"statusClass": "badge bg-dark-subtle border border-dark-subtle text-dark-emphasis rounded-pill",
+			"actions": [
+				{
+					"label": "Mark as Resolved",
+					"icon": "bi bi-bookmark-check me-10"
+				},
+				{
+					"label": "Assign Agent",
+					"icon": "bi bi-person-up me-10"
+				},
+				{
+					"label": "Reply to Customer",
+					"icon": "bi bi-reply me-10"
+				},
+				{
+					"label": "Add Internal Note",
+					"icon": "bi bi-gear me-10"
+				},
+				{
+					"label": "Close Ticket",
+					"icon": "bi bi-x-lg me-10",
+					"class": "text-danger dropdown-item-danger"
+				}
+			]
+		}
+	]
+}

@@ -1,0 +1,35 @@
+[
+	{
+		"platform": "Facebook",
+		"icon": "bi bi-facebook",
+		"bgColor": "bg-primary",
+		"totalFollowers": "1,842,709",
+		"lastMonth": "145,210",
+		"totalMonth": "184,910",
+		"growth": "18%",
+		"growthIcon": "bi bi-arrow-up-short",
+		"growthColor": "text-success"
+	},
+	{
+		"platform": "Instagram",
+		"icon": "bi bi-instagram",
+		"bgColor": "bg-danger",
+		"totalFollowers": "2,457,388",
+		"lastMonth": "176,490",
+		"totalMonth": "196,230",
+		"growth": "21%",
+		"growthIcon": "bi bi-arrow-up-short",
+		"growthColor": "text-success"
+	},
+	{
+		"platform": "Twitter/X",
+		"icon": "bi bi-twitter-x",
+		"bgColor": "bg-success",
+		"totalFollowers": "1,129,475",
+		"lastMonth": "89,310",
+		"totalMonth": "96,850",
+		"growth": "12%",
+		"growthIcon": "bi bi-arrow-up-short",
+		"growthColor": "text-success"
+	}
+]

@@ -1,0 +1,56 @@
+[
+	{
+		"title": "Total Users",
+		"icon": "bi bi-people-fill",
+		"value": "12,540",
+		"details": [
+			{
+				"label": "New This Month",
+				"value": "1,245"
+			},
+			{
+				"label": "Growth Rate",
+				"value": "12.4%",
+				"icon": "bi bi-graph-up",
+				"trend": "up",
+				"color": "text-success"
+			}
+		]
+	},
+	{
+		"title": "New Signups",
+		"icon": "bi bi-person-plus-fill",
+		"value": "3,129",
+		"details": [
+			{
+				"label": "Last Week",
+				"value": "650"
+			},
+			{
+				"label": "Conversion Rate",
+				"value": "9.8%",
+				"icon": "bi bi-arrow-up-short",
+				"trend": "up",
+				"color": "text-success"
+			}
+		]
+	},
+	{
+		"title": "Active Users",
+		"icon": "bi bi-activity",
+		"value": "8,492",
+		"details": [
+			{
+				"label": "Daily Avg",
+				"value": "580"
+			},
+			{
+				"label": "Retention Rate",
+				"value": "2.3%",
+				"icon": "bi bi-arrow-down-short",
+				"trend": "down",
+				"color": "text-danger"
+			}
+		]
+	}
+]

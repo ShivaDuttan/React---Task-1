@@ -1,0 +1,6 @@
+{
+  "name": "Silk Admin Dashboard",
+  "description": "Pixel-faithful React and Vite recreation of the Silk admin dashboard template featuring interactive charts, tables, email, chat, calendar, user management, UI components, and real-time theme customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

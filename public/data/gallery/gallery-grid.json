@@ -1,0 +1,42 @@
+[
+	{
+		"title": "Web Design",
+		"description": "Crafting seamless user experiences",
+		"imageUrl": "/images/card-2.jpg"
+	},
+	{
+		"title": "App Development",
+		"description": "Building intuitive mobile solutions",
+		"imageUrl": "/images/card-3.jpg"
+	},
+	{
+		"title": "Brand Strategy",
+		"description": "Empowering brands to stand out",
+		"imageUrl": "/images/card-4.jpg"
+	},
+	{
+		"title": "Marketing",
+		"description": "Reaching the right audience effectively",
+		"imageUrl": "/images/card-5.jpg"
+	},
+	{
+		"title": "Content Creation",
+		"description": "Stories that capture attention",
+		"imageUrl": "/images/card-6.jpg"
+	},
+	{
+		"title": "Photography",
+		"description": "Capturing moments that matter",
+		"imageUrl": "/images/card-8.jpg"
+	},
+	{
+		"title": "UI/UX",
+		"description": "Designing delightful interactions",
+		"imageUrl": "/images/card-7.jpg"
+	},
+	{
+		"title": "Innovation",
+		"description": "Turning ideas into reality",
+		"imageUrl": "/images/card-1.jpg"
+	}
+]

@@ -1,0 +1,478 @@
+{
+	"searchPlaceholder": "Search",
+	"emailActions": {
+		"selectAllCheckbox": true,
+		"buttons": [
+			{
+				"icon": "bi bi-trash",
+				"title": "Delete"
+			},
+			{
+				"icon": "bi bi-envelope-check",
+				"title": "Mark as Read"
+			},
+			{
+				"icon": "bi bi-exclamation-circle",
+				"title": "Report Spam"
+			},
+			{
+				"icon": "bi bi-archive",
+				"title": "Archive"
+			}
+		],
+		"dropdownActions": [
+			{
+				"icon": "bi bi-flag",
+				"label": "Mark as Important"
+			},
+			{
+				"icon": "bi bi-folder-plus",
+				"label": "Move to Folder"
+			},
+			{
+				"icon": "bi bi-star",
+				"label": "Add to Starred"
+			},
+			{
+				"icon": "bi bi-eye-slash",
+				"label": "Mark as Read"
+			},
+			{
+				"icon": "bi bi-trash3",
+				"label": "Delete Permanently",
+				"isDanger": true
+			}
+		]
+	},
+	"inbox": [
+		{
+			"id": 1,
+			"sender": "Kayne Doe",
+			"subject": "Meeting confirmed: Project Sync at 10:30 AM",
+			"time": "08:12 AM",
+			"avatar": "/images/avatars/face1.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 2,
+			"sender": "Linda Carlson",
+			"subject": "Your ticket #89247 has been updated",
+			"time": "9:47 AM",
+			"avatar": "/images/avatars/face2.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 3,
+			"sender": "Jordan Miles",
+			"subject": "Design draft ready for final approval",
+			"time": "12:44 AM",
+			"avatar": "/images/avatars/face3.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 4,
+			"sender": "Emily Tran",
+			"subject": "Friday wrap-up: Here’s what you missed",
+			"time": "11:05 AM",
+			"avatar": "/images/avatars/face4.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 5,
+			"sender": "Noah Patel",
+			"subject": "Reminder: Team lunch RSVP needed by EOD",
+			"time": "10:33 AM",
+			"avatar": "/images/avatars/face5.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 6,
+			"sender": "Sophia Lee",
+			"subject": "Monthly performance report is now available",
+			"time": "6:15 AM",
+			"avatar": "/images/avatars/face6.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 7,
+			"sender": "Carlos Mendes",
+			"subject": "Security update: Please reset your password",
+			"time": "2:29 AM",
+			"avatar": "/images/avatars/face7.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 8,
+			"sender": "Harper Brooks",
+			"subject": "New comment on your document: 'Q3 Strategy Plan'",
+			"time": "4:56 AM",
+			"avatar": "/images/avatars/face8.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 9,
+			"sender": "Olivia Chen",
+			"subject": "Invoice #78321 has been paid",
+			"time": "1:17 AM",
+			"avatar": "/images/avatars/face1.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 10,
+			"sender": "Daniel Kim",
+			"subject": "Join us for the product webinar this Thursday",
+			"time": "7:38 AM",
+			"avatar": "/images/avatars/face2.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "bi Delete"
+				},
+				{
+					"icon": "bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		}
+	],
+	"starred": [
+		{
+			"id": 1,
+			"sender": "Jordan Miles",
+			"subject": "Design draft ready for final approval",
+			"time": "12:44 AM",
+			"avatar": "/images/avatars/face1.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		}
+	],
+	"sent": [
+		{
+			"id": 1,
+			"sender": "Emily Tran",
+			"subject": "Friday wrap-up: Here’s what you missed",
+			"time": "11:05 AM",
+			"avatar": "/images/avatars/face2.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 2,
+			"sender": "Sophia Lee",
+			"subject": "Monthly performance report is now available",
+			"time": "6:15 AM",
+			"avatar": "/images/avatars/face3.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 3,
+			"sender": "Carlos Mendes",
+			"subject": "Security update: Please reset your password",
+			"time": "2:29 AM",
+			"avatar": "/images/avatars/face1.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 4,
+			"sender": "Harper Brooks",
+			"subject": "New comment on your document: 'Q3 Strategy Plan'",
+			"time": "4:56 AM",
+			"avatar": "/images/avatars/face5.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 5,
+			"sender": "Olivia Chen",
+			"subject": "Invoice #78321 has been paid",
+			"time": "1:17 AM",
+			"avatar": "/images/avatars/face7.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		}
+	],
+	"spam": [
+		{
+			"id": 1,
+			"sender": "John Doe",
+			"subject": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, obcaecati!",
+			"time": "12:44 AM",
+			"avatar": "/images/avatars/face8.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 2,
+			"sender": "Daniel Kim",
+			"subject": "Join us for the product webinar this Thursday",
+			"time": "7:38 AM",
+			"avatar": "/images/avatars/face4.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		}
+	],
+	"draft": [
+		{
+			"id": 1,
+			"sender": "Olivia Chen",
+			"subject": "Invoice #78321 has been paid",
+			"time": "1:17 AM",
+			"avatar": "/images/avatars/face2.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		}
+	],
+	"snoozed": [
+		{
+			"id": 1,
+			"sender": "Kayne Doe",
+			"subject": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, obcaecati!",
+			"time": "12:44 AM",
+			"avatar": "/images/avatars/face1.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 2,
+			"sender": "Daniel Kim",
+			"subject": "Join us for the product webinar this Thursday",
+			"time": "7:38 AM",
+			"avatar": "/images/avatars/face3.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		},
+		{
+			"id": 3,
+			"sender": "Kayne Doe",
+			"subject": "Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto, obcaecati!",
+			"time": "12:44 AM",
+			"avatar": "/images/avatars/face1.jpg",
+			"starred": false,
+			"read": false,
+			"actions": [
+				{
+					"icon": "bi bi-trash",
+					"title": "Delete"
+				},
+				{
+					"icon": "bi bi-envelope-check",
+					"title": "Mark as Read"
+				}
+			]
+		}
+	],
+	"trash": []
+}

@@ -1,0 +1,432 @@
+[
+    {
+        "id": "#U1021",
+        "name": "Nathan Brooks",
+        "email": "nathan.brooks@example.com",
+        "avatarLetter": "N",
+        "role": "Administrator",
+        "status": "Active",
+        "statusClass": "success",
+        "joinedAt": "Apr 2, 2025, 2:31 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1022",
+        "name": "Emily Clark",
+        "email": "emily.clark@example.com",
+        "avatar": "/images/avatars/face2.jpg",
+        "role": "Editor",
+        "status": "Pending",
+        "statusClass": "warning",
+        "joinedAt": "Apr 2, 2025, 2:31 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1023",
+        "name": "Daniel White",
+        "email": "daniel.white@example.com",
+        "avatarLetter": "D",
+        "role": "Viewer",
+        "status": "Active",
+        "statusClass": "success",
+        "joinedAt": "Apr 2, 2025, 2:31 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1024",
+        "name": "Sophie Turner",
+        "email": "sophie.turner@example.com",
+        "avatarLetter": "S",
+        "role": "Contributor",
+        "status": "Blocked",
+        "statusClass": "danger",
+        "joinedAt": "Apr 2, 2025, 2:31 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1025",
+        "name": "Liam Morgan",
+        "email": "liam.morgan@example.com",
+        "avatar": "/images/avatars/face5.jpg",
+        "role": "Administrator",
+        "status": "Active",
+        "statusClass": "success",
+        "joinedAt": "Apr 2, 2025, 2:31 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1026",
+        "name": "Ava Thompson",
+        "email": "ava.thompson@example.com",
+        "avatar": "/images/avatars/face2.jpg",
+        "role": "Editor",
+        "status": "Pending",
+        "statusClass": "warning",
+        "joinedAt": "Apr 3, 2025, 9:45 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1027",
+        "name": "Noah Patel",
+        "email": "noah.patel@example.com",
+        "avatar": "/images/avatars/face7.jpg",
+        "role": "Viewer",
+        "status": "Suspended",
+        "statusClass": "danger",
+        "joinedAt": "Mar 28, 2025, 3:22 PM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1028",
+        "name": "Sophia Martinez",
+        "email": "sophia.martinez@example.com",
+        "avatar": "/images/avatars/face8.jpg",
+        "role": "Moderator",
+        "status": "Active",
+        "statusClass": "success",
+        "joinedAt": "Apr 5, 2025, 11:18 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1029",
+        "name": "Ethan Zhang",
+        "email": "ethan.zhang@example.com",
+        "avatar": "/images/avatars/face4.jpg",
+        "role": "Administrator",
+        "status": "Active",
+        "statusClass": "success",
+        "joinedAt": "Mar 30, 2025, 7:55 PM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    },
+    {
+        "id": "#U1030",
+        "name": "Isabella Lee",
+        "email": "isabella.lee@example.com",
+        "avatar": "/images/avatars/face5.jpg",
+        "role": "Support",
+        "status": "Inactive",
+        "statusClass": "secondary",
+        "joinedAt": "Apr 1, 2025, 6:10 AM",
+        "actions": [
+            {
+                "label": "Edit User",
+                "icon": "bi-pencil-square",
+                "actionType": "link"
+            },
+            {
+                "label": "Reset Password",
+                "icon": "bi-shield-lock",
+                "actionType": "link"
+            },
+            {
+                "label": "Change Role",
+                "icon": "bi-key",
+                "actionType": "link"
+            },
+            {
+                "label": "Send Email",
+                "icon": "bi-envelope-at",
+                "actionType": "link"
+            },
+            {
+                "label": "Suspend User",
+                "icon": "bi-ban",
+                "actionType": "link"
+            },
+            {
+                "label": "Delete User",
+                "icon": "bi-x-circle",
+                "actionType": "button",
+                "class": "text-danger"
+            }
+        ]
+    }
+]

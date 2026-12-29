@@ -1,0 +1,30 @@
+[
+	{
+		"icon": "bi bi-cash",
+		"title": "Today's Revenue",
+		"amount": 8976,
+		"percentage": 22,
+		"percentage-icon": "bi bi-arrow-up-short"
+	},
+	{
+		"icon": "bi bi-currency-dollar",
+		"title": "Total Revenue",
+		"amount": 198523,
+		"percentage": 12,
+		"percentage-icon": "bi bi-arrow-up-short"
+	},
+	{
+		"icon": "bi bi-bag-check",
+		"title": "New Orders",
+		"amount": 1042,
+		"percentage": 8,
+		"percentage-icon": "bi bi-arrow-down-short"
+	},
+	{
+		"icon": "bi bi-people",
+		"title": "Active Customers",
+		"amount": 11238,
+		"percentage": 15,
+		"percentage-icon": "bi bi-arrow-up-short"
+	}
+]

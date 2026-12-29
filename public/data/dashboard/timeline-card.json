@@ -1,0 +1,40 @@
+{
+	"title": "Activity Timeline",
+	"activities": [
+		{
+			"initial": "E",
+			"color": "bg-primary",
+			"time": "Just now",
+			"headline": "Emma Wilson placed a new order",
+			"details": "Order #1042 for $89.99"
+		},
+		{
+			"initial": "B",
+			"color": "bg-success",
+			"time": "5 mins ago",
+			"headline": "Ben Carter updated product details",
+			"details": "\"Winter Jacket - Navy Blue\" stock updated to 120 units"
+		},
+		{
+			"initial": "S",
+			"color": "bg-warning",
+			"time": "12 mins ago",
+			"headline": "Sarah Lee added a new product",
+			"details": "\"Eco-Friendly Water Bottle\" listed at $24.00"
+		},
+		{
+			"initial": "J",
+			"color": "bg-danger",
+			"time": "30 mins ago",
+			"headline": "James Miller refunded an order",
+			"details": "Refund issued for Order #1039"
+		},
+		{
+			"initial": "L",
+			"color": "bg-info",
+			"time": "1 hour ago",
+			"headline": "Logan Myers created a discount code",
+			"details": "Promo \"SPRING15\" - 15% off sitewide"
+		}
+	]
+}

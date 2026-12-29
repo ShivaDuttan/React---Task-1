@@ -1,0 +1,57 @@
+{
+    "header": {
+        "title": "Recent Messages",
+        "newBadge": {
+            "label": "4 New"
+        }
+    },
+    "messages": [
+        {
+            "avatar": "A",
+            "sender": "Alex",
+            "subject": "New Message",
+            "content": "Hey! Are we still on for the 3 PM call?",
+            "time": "Just now"
+        },
+        {
+            "avatar": "J",
+            "sender": "John",
+            "subject": "Replied",
+            "content": "Got it! Let me check and get back to you.",
+            "time": "5 min ago"
+        },
+        {
+            "avatar": "S",
+            "sender": "Sarah",
+            "subject": "Mentioned you",
+            "content": "Tagged you in #designs: \"Thoughts on this?\"",
+            "time": "10 min ago"
+        },
+        {
+            "avatar": "M",
+            "sender": "Mark",
+            "subject": "Sent a File",
+            "content": "Shared \"Q2_Planning.pdf\" in General Chat",
+            "time": "30 min ago"
+        },
+        {
+            "avatar": "E",
+            "sender": "Ella",
+            "subject": "Reacted 👍",
+            "content": "Reacted to your message in Marketing Group",
+            "time": "1h ago"
+        },
+        {
+            "avatar": "T",
+            "sender": "Team Chat",
+            "subject": "New Messages",
+            "content": "3 unread messages in Project Alpha",
+            "time": "2h ago"
+        }
+    ],
+    "footer": {
+        "button": {
+            "label": "View all messages"
+        }
+    }
+}

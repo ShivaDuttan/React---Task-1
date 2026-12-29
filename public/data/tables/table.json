@@ -1,0 +1,72 @@
+[
+	{
+		"id": 1,
+		"name": "Alex Carter",
+		"email": "alex.carter@example.com",
+		"role": "Admin",
+		"status": "Active"
+	},
+	{
+		"id": 2,
+		"name": "Brooke Lewis",
+		"email": "brooke.lewis@example.com",
+		"role": "Editor",
+		"status": "Active"
+	},
+	{
+		"id": 3,
+		"name": "Chris Evans",
+		"email": "chris.evans@example.com",
+		"role": "Author",
+		"status": "Pending"
+	},
+	{
+		"id": 4,
+		"name": "Diana Moore",
+		"email": "diana.moore@example.com",
+		"role": "Subscriber",
+		"status": "Inactive"
+	},
+	{
+		"id": 5,
+		"name": "Eric Smith",
+		"email": "eric.smith@example.com",
+		"role": "Admin",
+		"status": "Active"
+	},
+	{
+		"id": 6,
+		"name": "Fiona Hall",
+		"email": "fiona.hall@example.com",
+		"role": "Editor",
+		"status": "Pending"
+	},
+	{
+		"id": 7,
+		"name": "George King",
+		"email": "george.king@example.com",
+		"role": "Author",
+		"status": "Active"
+	},
+	{
+		"id": 8,
+		"name": "Hannah Scott",
+		"email": "hannah.scott@example.com",
+		"role": "Subscriber",
+		"status": "Inactive"
+	},
+	{
+		"id": 9,
+		"name": "Isaac Turner",
+		"email": "isaac.turner@example.com",
+		"role": "Admin",
+		"status": "Active"
+	},
+	{
+		"id": 10,
+		"name": "Julia Perez",
+		"email": "julia.perez@example.com",
+		"role": "Editor",
+		"status": "Pending"
+	}
+]

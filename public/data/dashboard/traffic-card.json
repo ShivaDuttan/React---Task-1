@@ -1,0 +1,47 @@
+{
+	"title": "Traffic Overview",
+	"sources": [
+		{
+			"name": "Organic Search",
+			"count": 3214,
+			"percentage": 72,
+			"color": "success"
+		},
+		{
+			"name": "Direct Visitors",
+			"count": 2560,
+			"percentage": 58,
+			"color": "primary"
+		},
+		{
+			"name": "Social Media",
+			"count": 1843,
+			"percentage": 47,
+			"color": "info"
+		},
+		{
+			"name": "Paid Ads",
+			"count": 1102,
+			"percentage": 34,
+			"color": "warning"
+		},
+		{
+			"name": "Email Campaigns",
+			"count": 760,
+			"percentage": 25,
+			"color": "danger"
+		},
+		{
+			"name": "Referral Links",
+			"count": 529,
+			"percentage": 18,
+			"color": "dark"
+		},
+		{
+			"name": "Others",
+			"count": 145,
+			"percentage": 12,
+			"color": "secondary"
+		}
+	]
+}

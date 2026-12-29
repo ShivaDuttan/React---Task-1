@@ -1,0 +1,133 @@
+{
+   "sections": [
+      {
+         "title": "Starred",
+         "contacts": [
+            {
+               "name": "Jordan Lee",
+               "avatar": {
+                  "type": "image",
+                  "src": "/images/avatars/face3.jpg",
+                  "status": "online"
+               },
+               "lastMessage": "Sent the updated proposal.",
+               "timestamp": "5 min ago"
+            },
+            {
+               "name": "Maya Patel",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "M",
+                  "bgClass": "bg-warning",
+                  "status": "busy"
+               },
+               "lastMessage": "Can we reschedule tomorrow?",
+               "timestamp": "10:22 AM"
+            }
+         ]
+      },
+      {
+         "title": "All Chats",
+         "contacts": [
+            {
+               "name": "Ryan Kim",
+               "avatar": {
+                  "type": "image",
+                  "src": "/images/avatars/face3.jpg",
+                  "status": "online"
+               },
+               "lastMessage": "I'll review the notes tonight.",
+               "timestamp": "Yesterday"
+            },
+            {
+               "name": "Alicia Reyes",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "A",
+                  "bgClass": "bg-info",
+                  "status": "online"
+               },
+               "lastMessage": "Just uploaded the latest design draft",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "Sara Torres",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "S",
+                  "bgClass": "bg-info",
+                  "status": "online"
+               },
+               "lastMessage": "Thanks for the invitation!",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "Tyler Chen",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "T",
+                  "bgClass": "bg-info",
+                  "status": "invisible"
+               },
+               "lastMessage": "Got it. I'll be there by noon.",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "Lena Zhou",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "L",
+                  "bgClass": "bg-info",
+                  "status": "away"
+               },
+               "lastMessage": "Let's finalize the agenda.",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "Bryce Carter",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "B",
+                  "bgClass": "bg-info",
+                  "status": "away"
+               },
+               "lastMessage": "Meeting was moved to 4pm.",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "Nora Daniels",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "N",
+                  "bgClass": "bg-info",
+                  "status": "busy"
+               },
+               "lastMessage": "Draft shared in drive",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "Ethan Moore",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "E",
+                  "bgClass": "bg-info",
+                  "status": "online"
+               },
+               "lastMessage": "Invoice sent via email.",
+               "timestamp": "Apr 20"
+            },
+            {
+               "name": "John White",
+               "avatar": {
+                  "type": "letter",
+                  "letter": "J",
+                  "bgClass": "bg-info",
+                  "status": "online"
+               },
+               "lastMessage": "Thanks for the invitation!",
+               "timestamp": "Apr 20"
+            }
+         ]
+      }
+   ]
+}

@@ -1,0 +1,34 @@
+{
+    "user": {
+        "name": "John Doe",
+        "avatar": "/images/avatars/face1.jpg",
+        "role": "Admin"
+    },
+    "menuItems": [
+        {
+            "label": "My Profile",
+            "icon": "bi-person-circle",
+            "link": "#"
+        },
+        {
+            "label": "Messages",
+            "icon": "bi-chat-dots",
+            "link": "#"
+        },
+        {
+            "label": "Notifications",
+            "icon": "bi-bell",
+            "link": "#"
+        },
+        {
+            "label": "Settings",
+            "icon": "bi-gear",
+            "link": "#"
+        }
+    ],
+    "logout": {
+        "label": "Logout",
+        "icon": "bi-power",
+        "textClass": "text-danger"
+    }
+}

@@ -1,0 +1,55 @@
+{
+	"profile": {
+		"name": "Jane Foster",
+		"image": "/images/avatars/admin-main.jpg",
+		"email": "jane.foster@example.com",
+		"phone": "+01-23456789",
+		"address": "742 Springfield, IL 62704",
+		"website": "https://example.com/",
+		"planType": "Platinum",
+		"planPrice": "$256",
+		"memberSince": "10 April, 2024",
+		"lastActivity": "12:25AM, 25 April, 2025"
+	},
+	"actions": [
+		{
+			"label": "Call",
+			"icon": "bi bi-telephone"
+		},
+		{
+			"label": "Email",
+			"icon": "bi bi-envelope-open"
+		},
+		{
+			"label": "More",
+			"icon": "bi bi-three-dots",
+			"dropdown": [
+				{
+					"label": "View Login History",
+					"icon": "bi bi-clock-history"
+				},
+				{
+					"label": "Reset Password",
+					"icon": "bi bi-shield-lock"
+				},
+				{
+					"label": "Mute Notifications",
+					"icon": "bi bi-bell-slash"
+				},
+				{
+					"label": "Schedule Meeting",
+					"icon": "bi bi-calendar-event"
+				},
+				{
+					"label": "Block User",
+					"icon": "bi bi-ban",
+					"type": "danger"
+				}
+			]
+		}
+	],
+	"connectButton": {
+		"label": "Connect",
+		"class": "btn btn-primary"
+	}
+}
